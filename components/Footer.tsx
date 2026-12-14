@@ -5,6 +5,7 @@ import { Mail, MessageCircle, MapPin } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 import { categories } from "@/data/packages";
 import { CONTACT, whatsappLink } from "@/lib/contact";
+import BrandLogo from "./BrandLogo";
 
 export default function Footer() {
   const { language, t } = useLanguage();
@@ -20,9 +21,13 @@ export default function Footer() {
       <div className="container-max py-14 md:py-16">
         <div className="grid md:grid-cols-12 gap-10 mb-12">
           <div className="md:col-span-4">
-            <p className="font-heading text-xl font-semibold text-warm-white mb-2">
-              Pt.<span className="text-refer-yellow">ReFer</span>
-            </p>
+            <Link
+              href="/"
+              className="inline-block mb-2"
+              aria-label="Pt.ReFer"
+            >
+              <BrandLogo size="footer" />
+            </Link>
             <p className="text-sm text-muted-gray">{t.footer.tagline}</p>
             <p className="mt-4 inline-flex items-center gap-2 text-sm text-warm-white/70">
               <MapPin size={14} className="text-refer-yellow" />

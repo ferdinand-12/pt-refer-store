@@ -8,6 +8,7 @@ import { Menu, X, ArrowUpRight } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 import { whatsappLink } from "@/lib/contact";
 import LanguageSwitcher from "./LanguageSwitcher";
+import BrandLogo from "./BrandLogo";
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -50,9 +51,10 @@ export default function Navbar() {
       <div className="container-max flex items-center justify-between h-[72px] md:h-[84px]">
         <Link
           href="/"
-          className="font-heading text-lg md:text-xl font-semibold tracking-tight text-warm-white"
+          className="inline-flex items-center shrink-0"
+          aria-label="Pt.ReFer"
         >
-          Pt.<span className="text-refer-yellow">ReFer</span>
+          <BrandLogo size="navbar" eager />
         </Link>
 
         <nav className="hidden md:flex items-center gap-10">
